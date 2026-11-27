@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**aishwaryaparmar06-07/aishwaryaparmar06-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aishwarya Parmar 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech CSE (Cyber Security) Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔐 Interested in Cybersecurity, Network Security and Ethical Hacking.
+
+💻 Currently learning:
+- C++
+- Data Structures & Algorithms
+- Cybersecurity Fundamentals
+- Network Security
+
+🎯 My Goals:
+- Improve my programming skills
+- Build practical projects
+- Explore VAPT and Ethical Hacking
+- Grow as a Cybersecurity Professional
+
+🌱 Always learning and improving!
+
+📍 Bhopal, India
